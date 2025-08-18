@@ -5,7 +5,7 @@
 
 ## 💬 Sobre mim
 
-- 🎓 Formado em **[Análise e Desenvolvimento de Sistemas - Centro Universitário Senac]**
+- 🎓 Formado em **Análise e Desenvolvimento de Sistemas - Centro Universitário Senac**
 - 🌱 Estudando **Java, TypeScript, React, APIs REST, automações com Python e Power Platform**
 - 💡 Interesses: **Soluções web, automações, análise de dados e aplicações escaláveis**
 - 🤝 Buscando oportunidades em **estágios, freelas ou projetos colaborativos**
