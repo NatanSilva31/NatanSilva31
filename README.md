@@ -35,14 +35,14 @@
 
 ## 📊 Most Used Languages
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=NatanSilva31&layout=compact&langs_count=8&theme=github_dark)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=NatanSilva31&layout=compact&langs_count=8&theme=github-dark)
 
 ---
 
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=NatanSilva31&show_icons=true&theme=tokyonight" alt="Natan Silva GitHub stats"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=NatanSilva31&show_icons=true&theme=tokyonight" />
 </p>
 
 ---
