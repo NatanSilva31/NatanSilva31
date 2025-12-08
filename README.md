@@ -33,18 +33,6 @@
 
 ---
 
-## 📊 Most Used Languages
-![Top Langs](https://github-readme-stats-kappa-five.vercel.app/api/top-langs/?username=NatanSilva31&layout=compact&langs_count=8&theme=github-dark)
-
----
-
-## 📈 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats-kappa-five.vercel.app/api?username=NatanSilva31&show_icons=true&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
 ## 📫 Vamos nos conectar?
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/natanael-silva-a91922204/)
