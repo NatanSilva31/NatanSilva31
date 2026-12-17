@@ -8,7 +8,7 @@
 - 🎓 Formado em **Análise e Desenvolvimento de Sistemas - Centro Universitário Senac**
 - 🌱 Estudando **Java, TypeScript, React, APIs REST, automações com Python e Power Platform**
 - 💡 Interesses: **Desenvolvimento de software, resolução de problemas complexos, automações e aplicações escaláveis.**
-- 🤝 Buscando oportunidades em **estágios, freelas ou projetos colaborativos**
+- 🤝 Buscando oportunidades em **Dados, BI e Automação (Python, SQL, Power BI). Disponível para projetos freelance e colaborações open-source.**
 - 📫 Contato: **[natanael.silva125@outlook.com](natanael.silva125@outlook.com)**
 
 ---
